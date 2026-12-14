@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ title }}</title>
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="{{ '/css/style.css' | url}}">
 </head>
 <body>
 
@@ -12,10 +12,10 @@
      <h1>Eleventy</h1>
     <nav>
       <ul>
-       <li><a href="/">Início</a></li>
-        <li><a href="/requisitos/">Requisitos</a></li>
-        <li><a href="/instalacao/">Instalação</a></li>
-		<li><a href="/sobre/">Sobre</a></li>
+       <li><a href="{{ '/' | url}}">Início</a></li>
+        <li><a href="{{ '/requisitos/' | url}}">Requisitos</a></li>
+        <li><a href="{{ '/instalacao/' | url}}">Instalação</a></li>
+		<li><a href="{{ '/sobre/' | url}}">Sobre</a></li>
       </ul>
      </nav>
   </header>
@@ -26,7 +26,7 @@
 
   <footer>
     <hr>
-    <p>2026/2027||Site Criado por: Felisberto|Alcides|Vivaldo</p>
+    <p>2026/2027||Site Criado por: Felisberto |Alcides|Vivaldo</p>
   </footer>
 
 </body>
