@@ -28,7 +28,7 @@ jobs:
         run: npm run build -- --pathprefix="/meu-site-Eleventy/"
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: '_site'
 
